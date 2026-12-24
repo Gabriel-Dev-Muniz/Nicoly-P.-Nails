@@ -19,7 +19,7 @@ export const siteConfig = {
     { src: '/images/fotoTresAtt.jpg', alt: 'Manicure com acabamento sofisticado' },
     { src: '/images/fotoQuatroAtt.jpg', alt: 'Inspiração de unhas' },
     { src: '/images/fotoCincoAtt.jpg', alt: 'Unhas com acabamento delicado' },
-    { src: '/images/fotoSeisAtt.jpg', alt: 'Modelos que mudaram sua autoestima' },
+    { src: '/images/fotoSeisAtt.jpg', alt: 'Modelos que mudarão a sua autoestima' },
     { src: '/images/fotoSeteAtt.jpg', alt: 'Detalhes que transformam o dia' },
     { src: '/images/fotoOitoAtt.jpg', alt: 'Mais que unhas feitas, é amor-próprio' },
     { src: '/images/fotoNoveAtt.jpg', alt: 'Sua autoestima começa aqui' },
